@@ -25,6 +25,9 @@
 .oa-hero h1 { color: var(--night-ink); font-size: var(--a-display); line-height: .94; letter-spacing: -.035em; white-space: nowrap; margin-left: -.035em; }
 .oa-hero h1 .line { padding-bottom: .16em; margin-bottom: -.16em; }
 .oa-hero h1 mark { background: var(--yellow); color: var(--ink); padding: 0 .08em; margin: 0 .04em 0 0; }
+/* Longer headline (Dec 19): two lines on desktop, four on a phone, sized so the longest line fits. */
+.oa-hero h1.oa-h-long { font-size: min(calc((100vw - 2 * var(--m)) / 16.2), 7.5rem); }
+.oa-hero h1 .br-ph { display: none; }
 .oa-under { margin-top: auto; padding-top: clamp(40px, 6vw, 96px); display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; }
 .oa-stand { font-size: var(--s-lead); line-height: 1.3; max-width: 34ch; }
 .oa-act { display: flex; flex-direction: column; align-items: flex-end; gap: 14px; flex: none; }
@@ -127,6 +130,8 @@
 }
 @media (max-width: 760px) {
   .oa-hero { min-height: 0; padding-top: 8px; }
+  .oa-hero h1.oa-h-long { font-size: calc((100vw - 2 * var(--m)) / 9.6); }
+  .oa-hero h1 .br-ph { display: inline; }
   .oa-under { flex-direction: column; align-items: stretch; margin-top: 0; padding-top: 32px; gap: 24px; }
   .oa-stand { font-size: var(--s-lead); }
   .oa-act { align-items: stretch; gap: 12px; }
