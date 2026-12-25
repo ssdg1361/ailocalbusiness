@@ -1,0 +1,138 @@
+{{- define "main" }}
+{{- /* The talks page (/talks/): for the people who book speakers at chambers, libraries, schools and clubs.
+       Every word comes from the front matter of content/talks.md; this file only lays it out.
+       The head, the picture band, the three photographs and the yellow field are the site's own blocks.
+       The rest is styled in assets/css/extended/site-talks.css.
+       The request link is set once, here. A Tally form can replace the mailto later: change $request to
+       the form's link, or to "#request" with the form embedded in the last section, as /audit/ does. */}}
+{{- $p := .Params }}
+{{- $request := "mailto:spencerscottdigital@gmail.com?subject=Talk%20request" }}
+{{- $tel := "+12019033491" }}
+{{- $telClick := printf "onclick=\"return gtag_report_conversion('tel:%s');\"" $tel | safeHTMLAttr }}
+
+<header class="page-head tk-head wrap">
+  <h1 class="lines"><span class="line"><span data-line style="--i:0">{{ $p.h1 | default .Title }}</span></span></h1>
+  <div class="ax">
+    <div class="ph-side" data-rise style="--i:1">
+      <a class="button" href="{{ $request }}">{{ $p.request.button }}</a>
+      <a class="tl" href="tel:{{ $tel }}" {{ $telClick }}>or call (201) 903-3491</a>
+    </div>
+    {{- with $p.lead }}<p class="dek" data-rise style="--i:2">{{ . | markdownify }}</p>{{ end }}
+  </div>
+</header>
+
+{{- with $p.photo }}
+<figure class="page-photo"><img src="{{ .src }}" width="{{ .w }}" height="{{ .h }}" alt="{{ .alt }}" fetchpriority="high"{{ with .position }} style="{{ printf "object-position:%s" . | safeCSS }}"{{ end }}></figure>
+{{- end }}
+
+{{- with $p.who }}
+<section class="tk-who wrap ax" id="who" aria-labelledby="h-who">
+  <h2 id="h-who" class="ov-h2" data-reveal>{{ .heading }}</h2>
+  <div data-reveal style="--i:1">
+    <ul class="tk-groups">
+      {{- range .groups }}
+      <li>{{ . }}</li>
+      {{- end }}
+    </ul>
+    {{- with .note }}<p class="tk-who-note">{{ . | markdownify }}</p>{{ end }}
+  </div>
+</section>
+{{- end }}
+
+{{- with $p.talks }}
+<section class="tk-talks" id="talks" aria-labelledby="h-talks">
+  <div class="tk-talks-head">
+    <h2 id="h-talks" class="ov-h2" data-reveal>{{ .heading }}</h2>
+    {{- with .intro }}<p data-reveal style="--i:1">{{ . | markdownify }}</p>{{ end }}
+  </div>
+  <table class="tk-table">
+    <colgroup><col class="c1"><col class="c2"><col class="c3"><col class="c4"></colgroup>
+    <thead><tr><th scope="col"><span class="visually-hidden">Talk</span></th><th scope="col">What happens</th><th scope="col">Format</th><th scope="col" class="keep">Length</th></tr></thead>
+    <tbody>
+      {{- range $i, $t := .list }}
+      <tr data-reveal style="--i:{{ $i }}"><th scope="row"><span class="tk-title">{{ replace (htmlEscape $t.title) "[Town]" "<mark>[Town]</mark>" | safeHTML }}</span>{{ with $t.note }}<small>{{ . }}</small>{{ end }}</th><td data-l="What happens">{{ $t.text | markdownify }}</td><td data-l="Format">{{ $t.format }}</td><td class="keep" data-l="Length">{{ $t.length }}</td></tr>
+      {{- end }}
+    </tbody>
+  </table>
+  {{- /* One real question to try, built from the first town and trade in that county's finder data, as the home page tiles are. */}}
+  {{- with .try }}
+  {{- $c := partial "ailb/data.html" (printf "counties/%s" .county) }}
+  {{- $trade := index $c.finder.trades 0 }}
+  {{- $town := index (index $c.finder.towns 0) 0 }}
+  {{- $q := replace (index $trade 1) "{t}" $town }}
+  {{- $ask := replace (index $trade 2) "{t}" $town }}
+  <p class="tk-try" data-reveal>{{ .before }} <a class="tl" target="_blank" rel="noopener" href="https://chatgpt.com/?{{ querify "q" ($ask | htmlUnescape) | replaceRE `\+` `%20` | safeURL }}">Ask ChatGPT</a> &ldquo;{{ $ask | safeHTML }}&rdquo; or <a class="tl" target="_blank" rel="noopener" href="https://www.google.com/search?{{ querify "q" ($q | htmlUnescape) | replaceRE `\+` `%20` | safeURL }}">Google it</a>. {{ .after }}</p>
+  {{- end }}
+</section>
+{{- end }}
+
+{{- with $p.hosts }}
+<section class="tk-hosts" id="hosts" aria-labelledby="h-hosts">
+  <div class="wrap">
+    <div class="ax tk-hosts-head">
+      <h2 id="h-hosts" class="ov-h2" data-reveal>{{ .heading }}</h2>
+      {{- with .intro }}<p data-reveal style="--i:1">{{ . | markdownify }}</p>{{ end }}
+    </div>
+    <div class="grid tk-gets">
+      {{- range $i, $g := .list }}
+      <div data-reveal style="--i:{{ $i }}"><h3>{{ $g.title }}</h3><p>{{ $g.text | markdownify }}</p></div>
+      {{- end }}
+    </div>
+  </div>
+</section>
+{{- end }}
+
+{{- with $p.speaker }}
+<section class="tk-speaker wrap" id="speaker" aria-labelledby="h-speaker">
+  <h2 id="h-speaker" class="ov-h2" data-reveal>{{ .heading }}</h2>
+  <figure data-reveal style="--i:1"><img src="{{ .photo.src }}" width="{{ .photo.w }}" height="{{ .photo.h }}" loading="lazy" alt="{{ .photo.alt }}">{{ with .photo.caption }}<figcaption>{{ . | markdownify }}</figcaption>{{ end }}</figure>
+  <div class="tk-speaker-txt">
+    {{- range $i, $t := .paras }}
+    <p data-reveal style="--i:{{ add $i 1 }}">{{ $t | markdownify }}</p>
+    {{- end }}
+  </div>
+</section>
+{{- end }}
+
+{{- with $p.brevard }}
+<section class="tk-fl" id="brevard" aria-labelledby="h-brevard">
+  <div class="wrap ax">
+    <h2 id="h-brevard" class="ov-h2" data-reveal>{{ .heading }}</h2>
+    <div class="tk-fl-txt" data-reveal style="--i:1">
+      <p><img class="cap-img person" src="{{ .photo.src }}" width="{{ .photo.w }}" height="{{ .photo.h }}" loading="lazy" alt="{{ .photo.alt }}">{{ .text | markdownify }}</p>
+      <p>{{ .call }} <a class="tl" href="tel:{{ .tel }}" {{ printf "onclick=\"return gtag_report_conversion('tel:%s');\"" .tel | safeHTMLAttr }}>{{ .phone }}</a>.{{ with .more }} <a class="tl" href="{{ .href }}">{{ .label }}</a>.{{ end }}</p>
+    </div>
+  </div>
+</section>
+{{- end }}
+
+{{- with $p.request }}
+<section id="request" aria-labelledby="h-request">
+  {{- with $p.trio }}
+  <div class="trio tk-trio">
+    {{- range . }}
+    <img src="{{ .src }}" width="{{ .w }}" height="{{ .h }}" loading="lazy" alt="{{ .alt }}">
+    {{- end }}
+  </div>
+  {{- end }}
+  <div class="close">
+    <div class="wrap grid">
+      <div class="lhs">
+        <h2 id="h-request" data-reveal>{{ .heading }}</h2>
+        <p class="say" data-reveal style="--i:1">{{ .say | markdownify }}</p>
+        <!-- Request a talk: a mailto link for now. A Tally form can replace it later. Swap $request at the top of layouts/_default/talks.html for the form's link, or embed the form here the way layouts/_default/audit.html does. -->
+        <div class="tk-act" data-reveal style="--i:2">
+          <a class="button plain" href="{{ $request }}">{{ .button }}</a>
+          <a class="tl" href="{{ $request }}">spencerscottdigital@gmail.com</a>
+        </div>
+      </div>
+      <div class="rhs" data-reveal style="--i:3">
+        <a href="tel:{{ $tel }}" {{ $telClick }}>(201) 903-3491</a>
+        <p>{{ .phoneNote }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+{{- end }}
+
+{{- end }}

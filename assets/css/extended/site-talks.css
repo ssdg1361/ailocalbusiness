@@ -1,0 +1,105 @@
+/* ==========================================================================
+   The talks page (/talks/, layouts/_default/talks.html).
+   Loads after custom.css, site-additions.css and site-overview.css (files in
+   this folder load in name order) and uses only custom.css tokens: no new
+   colours, faces or sizes. The head, the picture band, the three photographs
+   and the yellow field are the site's own (.page-head, .page-photo, .trio,
+   .close); only the blocks below are new, each modelled on a block the home
+   or county pages already have.
+   ========================================================================== */
+
+/* The page's own town slot: [Town] in the first talk's title, marked like "Get found" on the county pages */
+.tk-talks mark { background: var(--yellow); color: inherit; padding: 0 .08em; }
+
+/* ---------- Who it is for: the heading at the margin, the groups hanging from the axis ---------- */
+.tk-who { padding-top: var(--pad); padding-bottom: var(--pad); align-items: start; }
+.tk-groups { list-style: none; margin: 0; padding: 6px 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px var(--gap); font-family: var(--f-display); font-size: var(--s-lead); line-height: 1.2; letter-spacing: -.01em; }
+.tk-groups li { position: relative; padding-left: 1.1em; }
+.tk-groups li::before { content: ''; position: absolute; left: 0; top: .4em; width: .42em; height: .42em; background: var(--accent); }
+.tk-who-note { margin-top: 28px; max-width: 46ch; }
+
+/* ---------- The four talks: a table on orange, as "Three places they look" is on the home page ---------- */
+.tk-talks { background: var(--accent); padding: var(--pad) var(--m); }
+.tk-talks-head { display: grid; grid-template-columns: calc(var(--axis) - var(--m)) minmax(0, 1fr); align-items: end; margin-bottom: clamp(28px, 3.4vw, 56px); }
+.tk-talks-head p { font-size: var(--s-lead); line-height: 1.3; max-width: 30ch; }
+.tk-table { width: 100%; border-collapse: collapse; table-layout: fixed; border: 0; }
+.tk-table col.c1 { width: 30%; } .tk-table col.c3 { width: 17%; } .tk-table col.c4 { width: 15%; }
+.tk-table th, .tk-table td { text-align: left; vertical-align: top; font-weight: 400; border: 0; padding: clamp(18px, 2vw, 30px) clamp(16px, 1.8vw, 26px); }
+.tk-table thead th { font-weight: 600; padding-block: 16px; vertical-align: bottom; }
+.tk-table tbody tr:nth-child(odd) { background: var(--bg); }
+.tk-table tbody tr:nth-child(even) { background: var(--surface); }
+.tk-title { display: block; font-family: var(--f-display); font-size: var(--s-lead); line-height: 1.1; letter-spacing: -.01em; }
+.tk-table tbody th small { display: block; margin-top: 10px; font-size: var(--s-small); line-height: 1.4; }
+.tk-table .keep { background: var(--ink); color: var(--bg); }
+.tk-table thead .keep { padding-top: 28px; }
+.tk-try { margin-top: clamp(28px, 3vw, 48px); font-size: var(--s-lead); line-height: 1.3; max-width: 44ch; }
+
+/* ---------- What hosts get: four columns on black, as "Scattered, then found" is on the county pages ---------- */
+.tk-hosts { background: var(--night); color: var(--night-ink); padding-block: var(--pad); }
+.tk-hosts h2, .tk-hosts h3 { color: var(--night-ink); }
+.tk-hosts-head { align-items: end; }
+.tk-hosts-head p { font-size: var(--s-lead); line-height: 1.3; max-width: 34ch; }
+.tk-gets { margin-top: clamp(40px, 4.4vw, 72px); row-gap: 40px; }
+.tk-gets > div { grid-column: span 3; }
+.tk-gets h3 { font-family: var(--f-text); font-size: var(--s-lead); font-weight: 600; letter-spacing: 0; line-height: 1.2; margin-bottom: 8px; }
+.tk-gets p { max-width: 34ch; }
+.tk-gets a { text-decoration: underline; text-decoration-thickness: .07em; text-underline-offset: .2em; white-space: nowrap; }
+
+/* ---------- About the speaker: the photograph left of the axis, the words hanging from it ---------- */
+.tk-speaker { display: grid; grid-template-columns: calc(var(--axis) - var(--m)) minmax(0, 1fr); grid-template-rows: auto 1fr; grid-template-areas: "pic head" "pic text"; align-items: start; padding-top: calc(var(--pad) + 24px); padding-bottom: calc(var(--pad) + 24px); }
+.tk-speaker h2 { grid-area: head; margin-bottom: clamp(20px, 2.4vw, 32px); }
+.tk-speaker figure { grid-area: pic; margin: 0; padding-right: clamp(24px, 4vw, 64px); max-width: 480px; }
+.tk-speaker img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; filter: grayscale(1) contrast(1.05); }
+.tk-speaker figcaption { margin-top: 8px; font-size: var(--s-small); line-height: 1.4; }
+.tk-speaker-txt { grid-area: text; }
+.tk-speaker-txt p { font-size: var(--s-lead); line-height: 1.3; max-width: 46ch; }
+.tk-speaker-txt p + p { margin-top: 1em; }
+.tk-speaker-txt a { text-decoration: underline; text-decoration-thickness: .07em; text-underline-offset: .2em; }
+
+/* ---------- For Brevard County groups: one short band, Andrew as /brevard/ shows him ---------- */
+.tk-fl { background: var(--sage); padding-block: clamp(48px, 5vw, 80px); }
+.tk-fl .ax { align-items: start; }
+.tk-fl h2 { padding-right: clamp(24px, 4vw, 64px); }
+.tk-fl-txt p { font-size: var(--s-lead); line-height: 1.3; max-width: 46ch; }
+.tk-fl-txt p + p { margin-top: 1em; }
+.tk-fl-txt a { font-weight: 600; white-space: nowrap; }
+
+/* ---------- Request a talk: the site's yellow closing field, with a button ---------- */
+.tk-trio img:nth-child(3) { object-position: 50% 62%; }
+.tk-act { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; margin-top: 28px; }
+
+@media (max-width: 1100px) {
+  .tk-gets > div { grid-column: span 6; }
+  .tk-groups { grid-template-columns: 1fr; gap: 12px; }
+  /* From here down the table is one block per talk, each cell under its own label, as the home page table is on a phone */
+  .tk-table, .tk-table tbody, .tk-table tr, .tk-table th, .tk-table td { display: block; }
+  .tk-table colgroup, .tk-table col { display: none; }
+  .tk-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .tk-table tbody tr { margin-bottom: 8px; }
+  .tk-table tbody tr:nth-child(even) { background: var(--bg); }
+  .tk-table tbody th { padding: 22px 18px 4px; }
+  .tk-title { font-size: min(1.5rem, 6.4vw); }
+  .tk-table td { padding: 10px 18px; }
+  .tk-table td:not(.keep) { max-width: 64ch; }
+  .tk-table td::before { content: attr(data-l); display: block; font-weight: 600; font-size: var(--s-small); line-height: 1.5; }
+  .tk-table td.keep { margin-top: 10px; padding: 14px 18px 16px; }
+}
+@media (max-width: 760px) {
+  /* the headline stays on two lines on the narrowest phones */
+  .tk-head h1 { font-size: min(1.75rem, 7.3vw); }
+  .tk-who h2 { margin-bottom: 24px; }
+  .tk-talks-head { display: block; }
+  .tk-talks-head p { margin-top: 16px; max-width: 34ch; }
+  .tk-hosts-head p { margin-top: 20px; }
+  .tk-gets { row-gap: 28px; }
+  .tk-gets > div { grid-column: 1 / -1; }
+  .tk-gets p { max-width: none; }
+  .tk-speaker { display: block; }
+  .tk-speaker h2 { margin-bottom: 24px; }
+  .tk-speaker figure { padding-right: 0; margin-bottom: 24px; max-width: 320px; }
+  .tk-speaker-txt p, .tk-fl-txt p { line-height: 1.35; }
+  .tk-fl h2 { padding-right: 0; margin-bottom: 20px; }
+  .tk-act { flex-direction: column; align-items: stretch; gap: 12px; }
+  .tk-act .button { width: 100%; }
+  .tk-act .tl { align-self: flex-start; min-height: 44px; display: inline-flex; align-items: center; overflow-wrap: anywhere; }
+}
