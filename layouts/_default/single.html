@@ -13,13 +13,13 @@
         <span>{{ .Date.Format "January 2, 2006" }}{{ if site.Params.ShowReadingTime }} &middot; {{ .ReadingTime }} min read{{ end }}</span>
         <span>By Spencer, Glen Rock NJ</span>
       </p>
-      <a class="button" href="/audit/" onclick="return gtag_report_conversion('/audit/');">Free presence check</a>
+      <a class="button" href="/audit/" onclick="return gtag_report_conversion('/audit/');">Free Google and ChatGPT Check</a>
       {{- else if eq .RelPermalink "/audit/" }}
       {{- /* On the free check page itself, the button goes down to the form instead of reloading the page. */}}
-      <a class="button" href="#form">Free presence check</a>
+      <a class="button" href="#form">Free Google and ChatGPT Check</a>
       {{ partial "ailb/phones.html" . }}
       {{- else }}
-      <a class="button" href="/audit/" onclick="return gtag_report_conversion('/audit/');">Free presence check</a>
+      <a class="button" href="/audit/" onclick="return gtag_report_conversion('/audit/');">Free Google and ChatGPT Check</a>
       {{ partial "ailb/phones.html" . }}
       {{- end }}
     </div>
@@ -51,7 +51,7 @@
 
     {{- if ne .RelPermalink "/audit/" }}
     <div class="check">
-      <h2>Free presence check</h2>
+      <h2>Free Google and ChatGPT Check</h2>
       <p>Find out what Google and ChatGPT actually say about your business. No pitch.</p>
       <a class="button plain" href="/audit/" onclick="return gtag_report_conversion('/audit/');">Get yours</a>
     </div>

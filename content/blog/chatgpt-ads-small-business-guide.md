@@ -160,4 +160,4 @@ What it does *not* replace is the thing that actually gets you named inside Chat
 
 ---
 
-*Want to know whether ChatGPT recommends your business before you spend a dime on ads? I run a [free AI search audit](/audit/) for Bergen County and North Jersey businesses — or call/text **[(201) 903-3491](tel:+12019033491)**.*
+*Want to know whether ChatGPT recommends your business before you spend a dime on ads? I run a [free Google and ChatGPT Check](/audit/) for Bergen County and North Jersey businesses — or call/text **[(201) 903-3491](tel:+12019033491)**.*

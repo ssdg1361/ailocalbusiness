@@ -37,7 +37,7 @@ Understanding [what AI search actually looks for](https://ailocalbusiness.biz/bl
 
 Stop paying the "WordPress Tax."
 
-[Get your free AI Search Audit](/audit/) and see how your site stacks up against the new speed standards.
+[Get your free Google and ChatGPT Check](/audit/) and see how your site stacks up against the new speed standards.
 
 <script type="application/ld+json">
 {

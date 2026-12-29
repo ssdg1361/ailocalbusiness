@@ -58,4 +58,4 @@ The most useful thing you can do is make your Google profile, your ChatGPT profi
 ## Where to start
 
 - New to ChatGPT profiles? Read [does your local business need one?](/blog/chatgpt-business-profile-local-business/)
-- Want it handled? I set up both for local businesses. See [ChatGPT business profile setup](/chatgpt-business-profile/) or start with the [free presence check](/audit/).
+- Want it handled? I set up both for local businesses. See [ChatGPT business profile setup](/chatgpt-business-profile/) or start with the [free Google and ChatGPT Check](/audit/).

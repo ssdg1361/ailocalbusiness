@@ -81,7 +81,7 @@ hosts:
     - title: "A handout"
       text: "Everyone in the room gets a handout to take back to work."
     - title: "A free report"
-      text: "Any attendee who wants one gets a free [3-Point Visibility Report](/audit/). It shows how their business shows up on Google, on its website and in AI search, plus three fixes."
+      text: "Any attendee who wants one gets a free [Google and ChatGPT Check](/audit/). It shows how their business shows up on Google, on its website and in AI search, plus three fixes."
 
 # About the speaker
 speaker:

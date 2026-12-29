@@ -1,5 +1,5 @@
 ---
-title: "Free Online Presence Check for Your Business"
+title: "Free Google and ChatGPT Check for Your Business"
 description: "Find out exactly how your business shows up on Google, ChatGPT, Gemini and AI search, completely free. For local businesses in Bergen County, NJ and Brevard County, FL."
 url: /audit/
 ogImage: "images/og/ailb-share-free-check.jpg"

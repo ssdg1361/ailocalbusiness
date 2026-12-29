@@ -68,4 +68,4 @@ These come from OpenAI's help page, and they may change while it's in beta.
 
 ## Should you do it now?
 
-If ChatGPT has a listing for you, yes. It's new, and it puts the details people see about you in your hands. If you'd rather not deal with the verification and ID steps, [I can set it up for you](/chatgpt-business-profile/). And if you want to see what ChatGPT says about you today first, the [free visibility report](/audit/) covers that.
+If ChatGPT has a listing for you, yes. It's new, and it puts the details people see about you in your hands. If you'd rather not deal with the verification and ID steps, [I can set it up for you](/chatgpt-business-profile/). And if you want to see what ChatGPT says about you today first, the [free Google and ChatGPT Check](/audit/) covers that.

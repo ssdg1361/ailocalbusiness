@@ -62,4 +62,4 @@ Nothing wrong with experimenting — just do it in the right order. Get the orga
 
 ---
 
-*Not sure whether ChatGPT already recommends your business? I run a [free AI search audit](/audit/) for Bergen County and North Jersey businesses — or call/text **[(201) 903-3491](tel:+12019033491)**.*
+*Not sure whether ChatGPT already recommends your business? I run a [free Google and ChatGPT Check](/audit/) for Bergen County and North Jersey businesses — or call/text **[(201) 903-3491](tel:+12019033491)**.*

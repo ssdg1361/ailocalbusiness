@@ -56,7 +56,7 @@ Because you can't buy your way to the top of ChatGPT, you *must* earn it. If you
 
 You work hard to provide top-tier service to your Bergen County neighbors. Your online presence should work just as hard to bring those neighbors to your door. You don't need marketing jargon or a bloated ad budget; you just need a smart, targeted strategy that puts you exactly where your customers are looking.
 
-Ready to see how your business currently looks to search engines and AI? Get your [Free AI Search Audit](/audit/) today, or email me directly at spencerscottdigital@gmail.com. Let's get your phone ringing.
+Ready to see how your business currently looks to search engines and AI? Get your [free Google and ChatGPT Check](/audit/) today, or email me directly at spencerscottdigital@gmail.com. Let's get your phone ringing.
 
 ---
 

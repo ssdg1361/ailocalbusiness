@@ -101,4 +101,4 @@ The businesses that invest in this now, while the field is still emerging, will 
 
 ---
 
-*Curious where your business stands in AI search? I run [free AI search audits](/audit/) for Bergen County businesses. You'll see exactly what ChatGPT, Perplexity, and Google's AI say about your business — and where the opportunities are.*
+*Curious where your business stands in AI search? I run a [free Google and ChatGPT Check](/audit/) for Bergen County businesses. You'll see exactly what ChatGPT, Perplexity, and Google's AI say about your business — and where the opportunities are.*

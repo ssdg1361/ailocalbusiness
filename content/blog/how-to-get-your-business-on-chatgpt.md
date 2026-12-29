@@ -100,4 +100,4 @@ Getting on ChatGPT isn't a separate marketing track — it's strong local SEO, s
 
 ---
 
-*Want to see exactly how your business shows up on ChatGPT and other AI platforms today? I run a [free AI search audit](/audit/) for Bergen County and North Jersey businesses — or call or text **[(201) 903-3491](tel:+12019033491)**. No pitch, just a clear report on where you stand.*
+*Want to see exactly how your business shows up on ChatGPT and other AI platforms today? I run a [free Google and ChatGPT Check](/audit/) for Bergen County and North Jersey businesses — or call or text **[(201) 903-3491](tel:+12019033491)**. No pitch, just a clear report on where you stand.*

@@ -63,7 +63,7 @@ Who ChatGPT recommends still comes from what it can read about you elsewhere: yo
 
 ## How it works
 
-**1. Free check.** I look up how ChatGPT and Google describe your business today. [Get your free presence check](/audit/).
+**1. Free check.** I look up how ChatGPT and Google describe your business today. [Get your free Google and ChatGPT Check](/audit/).
 
 **2. Claim and verify.** We set up the account together and find your listing. You handle the ID check, I handle the rest. OpenAI reviews each claim and emails a decision.
 

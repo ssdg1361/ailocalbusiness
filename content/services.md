@@ -123,9 +123,9 @@ If customers in your area are searching for what you do, we can help them find y
 
 ## How it works
 
-**1. Free AI Search Audit:** we'll run your business through a comprehensive check: where do you show up in Google? What happens when someone asks ChatGPT about your service in your area? Where are the gaps? This is completely free, no strings attached.
+**1. Free Google and ChatGPT Check:** we'll run your business through a comprehensive check: where do you show up in Google? What happens when someone asks ChatGPT about your service in your area? Where are the gaps? This is completely free, no strings attached.
 
-**2. Custom strategy:** based on the audit, we'll put together a specific plan for your business. No generic playbooks: every local market and every business has different opportunities.
+**2. Custom strategy:** based on the check, we'll put together a specific plan for your business. No generic playbooks: every local market and every business has different opportunities.
 
 **3. Execution:** we do the work while you run your business. We handle the optimization, content creation, citation building, site builds, ads, and ongoing monitoring.
 
@@ -133,10 +133,18 @@ If customers in your area are searching for what you do, we can help them find y
 
 ---
 
+## Talks and workshops {#talks}
+
+Run a chamber, a library program or a business group? We give talks on how Google and AI search pick local businesses, using your own town as the example.
+
+**[See the talks and workshops →](/talks/)**
+
+---
+
 ## Ready to see where you stand?
 
 The first step is always the same: let's find out what happens when your customers search for you.
 
-**[Get your free AI search audit →](/audit/)**
+**[Get your free Google and ChatGPT Check →](/audit/)**
 
-No pitch, no pressure. Just a clear picture of where your business shows up — and where it doesn't.
+No pitch, no pressure. Just a clear picture of where your business shows up, and where it doesn't.

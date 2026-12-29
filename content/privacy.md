@@ -15,13 +15,13 @@ This site, ailocalbusiness.biz, is run by Spencer Scott Digital LLC, a New Jerse
 
 ## What we collect
 
-**Information you give us.** When you ask for a free presence check or contact us, we collect what you type in: usually your name, business name, email, phone number, website and any notes. The free check form is run by Tally (tally.so). If you call or email, we keep the record of that conversation.
+**Information you give us.** When you ask for a free Google and ChatGPT Check or contact us, we collect what you type in: usually your name, business name, email, phone number, website and any notes. The free check form is run by Tally (tally.so). If you call or email, we keep the record of that conversation.
 
 **Information collected automatically.** Like most websites, we use Google Analytics to understand how people find and use the site: pages visited, how long you stayed, the type of device and browser you used, your approximate location (city level) and the site that sent you here. We also use Google Ads conversion tracking to see when an ad leads to a phone call or a form. These tools use cookies and similar technology. We do not collect your name or contact details this way.
 
 ## How we use it
 
-- To reply to you and do the work you asked for, like your free presence check.
+- To reply to you and do the work you asked for, like your free Google and ChatGPT Check.
 - To follow up about our services. You can tell us to stop at any time.
 - To understand which pages and ads work so we can improve the site.
 

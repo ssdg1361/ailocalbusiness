@@ -73,7 +73,7 @@ You also deal directly with me: the person writing the copy, checking the schema
 
 The first step costs nothing. Let's find out exactly what happens when your customers search for you — on Google, in the Map Pack, and in ChatGPT.
 
-**[Get your free AI search audit →](/audit/?county=bergen)** or call or text **[(201) 903-3491](tel:+12019033491)**.
+**[Get your free Google and ChatGPT Check →](/audit/?county=bergen)** or call or text **[(201) 903-3491](tel:+12019033491)**.
 
 No pitch, no pressure — just a clear picture of where you're winning and where you're missing calls.
 
